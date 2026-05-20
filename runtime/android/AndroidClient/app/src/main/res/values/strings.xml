@@ -1,3 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">FunASR</string>
+    <string name="app_name">FunASR Verify</string>
+    <string name="tab_realtime">实时语音</string>
+    <string name="tab_file">文件转写</string>
+    <string name="tab_history">历史记录</string>
+    <string name="tab_settings">设置</string>
+    <string name="mode_2pass">2pass (实时+离线)</string>
+    <string name="mode_offline">offline (纯离线)</string>
+    <string name="mode_online">online (纯实时)</string>
 </resources>
